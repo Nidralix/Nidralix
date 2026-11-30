@@ -27,8 +27,8 @@ Contact: [wanttobegoodboys512@gmail.com](mailto:wanttobegoodboys512@gmail.com) �
 
 Cleaning up and publishing my local tools one by one. First up:
 
-- **WirelessUP**: Zero-dependency two-way Laptop ↔ Phone LAN file transfer via QR code, with Windows *Send To* integration. *(publishing first)*
-- **GamingOptimizer v3**: Modular native Windows WPF PowerShell utility for power plans, Wi-Fi adapter tweaks, display/DPI, and reversible backups. *(polishing minor update)*
+- **[WirelessUP](https://github.com/Nidralix/wirelessup)**: Zero-dependency two-way Laptop ↔ Phone LAN file transfer via QR code, with Windows *Send To* integration.
+- **[GamingOptimizer v3](https://github.com/Nidralix/win-gaming-optimizer)**: Modular native Windows WPF PowerShell utility for power plans, Wi-Fi adapter tweaks, display/DPI, and reversible backups.
 
 Coming after those: **FYTM** (YouTube Music ambilight & rhythm visualizer extension), **SaveEdit Universal**, **ahk-predictive-angler**, and **Hand_Auto**.
 
