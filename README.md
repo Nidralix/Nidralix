@@ -84,8 +84,8 @@ Cleaning up and publishing my local tools one by one.
 </p>
 
 <p align="center">
-  <img height="162" src="https://github-readme-stats.vercel.app/api?username=Nidralix&show_icons=true&bg_color=191724&border_color=26233a&title_color=f6c177&icon_color=c4a7e7&text_color=e0def4&ring_color=f6c177" alt="Nidralix GitHub Stats" />
-  <img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nidralix&layout=compact&bg_color=191724&border_color=26233a&title_color=f6c177&text_color=e0def4" alt="Nidralix Top Languages" />
+  <img height="162" src="https://github-stats-extended.vercel.app/api?username=Nidralix&show_icons=true&bg_color=191724&border_color=26233a&title_color=f6c177&icon_color=c4a7e7&text_color=e0def4&ring_color=f6c177" alt="Nidralix GitHub Stats" />
+  <img height="162" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nidralix&layout=compact&bg_color=191724&border_color=26233a&title_color=f6c177&text_color=e0def4" alt="Nidralix Top Languages" />
 </p>
 
 <p align="center">
