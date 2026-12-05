@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="28" height="28" role="presentation">
+  <style>
+    @keyframes steamRise {
+      0%, 100% { transform: translateY(0px); opacity: 0.9; }
+      50%      { transform: translateY(-2px); opacity: 0.3; }
+    }
+    .st { animation: steamRise 2.4s steps(2, end) infinite; }
+  </style>
+  <g shape-rendering="crispEdges">
+    <rect x="2" y="2" width="24" height="24" fill="#191724"/>
+    <rect x="2" y="2" width="24" height="2" fill="#26233a"/>
+    <rect x="2" y="24" width="24" height="2" fill="#26233a"/>
+    <rect x="2" y="2" width="2" height="24" fill="#26233a"/>
+    <rect x="24" y="2" width="2" height="24" fill="#26233a"/>
+
+    <!-- Rising Pixel Steam -->
+    <g class="st">
+      <rect x="10" y="6" width="2" height="2" fill="#e0def4"/>
+      <rect x="11" y="8" width="2" height="2" fill="#c4a7e7"/>
+      <rect x="15" y="5" width="2" height="2" fill="#c4a7e7"/>
+      <rect x="14" y="7" width="2" height="3" fill="#e0def4"/>
+    </g>
+
+    <!-- Mug Body & Handle -->
+    <rect x="8" y="12" width="10" height="9" fill="#e0def4"/>
+    <rect x="9" y="13" width="8" height="2" fill="#f6c177"/>
+    <rect x="18" y="14" width="3" height="5" fill="#908caa"/>
+    <rect x="18" y="15" width="2" height="3" fill="#191724"/>
+    <rect x="7" y="21" width="12" height="2" fill="#393552"/>
+  </g>
+</svg>
